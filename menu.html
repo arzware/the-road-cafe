@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e92712">
+  <meta name="description" content="Explore The Road Cafe menu — coffee and bites made for the miles.">
+  <title>Menu — The Road Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header menu-header">
+    <a class="brand" href="index.html" aria-label="The Road Cafe home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+      <span>THE ROAD <b>CAFE</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation"><a href="index.html#experience">Experience</a><a href="index.html#location">Location</a><a class="active" href="menu.html">Menu</a></nav>
+    <a class="nav-cta" href="index.html">Back to the road <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <div class="mobile-nav" aria-hidden="true"><a href="index.html">Home</a><a href="index.html#location">Location</a><a href="menu.html">Menu</a></div>
+  </header>
+
+  <main id="main">
+    <section class="menu-hero">
+      <div class="menu-hero-copy">
+        <p class="eyebrow reveal">FUEL FOR WHAT’S NEXT</p>
+        <h1 class="reveal">THE ROAD<br><em>MENU.</em></h1>
+        <p class="reveal">Coffee, cold drinks, and small rewards—made for the pause and ready for the road.</p>
+      </div>
+      <div class="menu-hero-art reveal" aria-hidden="true">
+        <div class="big-cup"><span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span><div class="cup-body"><i></i></div></div>
+        <span class="orbit-text">BREWED • POURED • READY • BREWED • POURED • READY •</span>
+      </div>
+      <div class="menu-note"><span>PREVIEW MENU</span><p>Items and prices shown below are presentation placeholders until the official menu is provided.</p></div>
+    </section>
+
+    <section class="menu-browser section-shell">
+      <div class="menu-tools reveal">
+        <div class="menu-search"><label for="menu-search">Find a favorite</label><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="menu-search" type="search" placeholder="Search the menu…" autocomplete="off"></div></div>
+        <div class="chips" aria-label="Filter menu categories">
+          <button class="chip active" data-filter="popular">Popular</button>
+          <button class="chip" data-filter="hot">Hot coffee</button>
+          <button class="chip" data-filter="cold">Cold drinks</button>
+          <button class="chip" data-filter="bites">Bites</button>
+          <button class="chip" data-filter="all">All menu</button>
+        </div>
+      </div>
+
+      <div class="menu-count reveal"><span><b id="visible-count">4</b> selections</span><span>THE ROAD / MENU 01</span></div>
+
+      <div class="menu-grid">
+        <article class="menu-item reveal" data-category="hot popular" data-name="road espresso bold short espresso"><span class="item-index">01</span><div class="item-icon espresso" aria-hidden="true"><i></i></div><div class="item-copy"><p>HOT / SIGNATURE</p><h2>Road Espresso</h2><span>Short, bold, and ready before you are.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="hot popular" data-name="flat white smooth espresso milk"><span class="item-index">02</span><div class="item-icon latte" aria-hidden="true"><i></i></div><div class="item-copy"><p>HOT / CLASSIC</p><h2>Flat White</h2><span>Silky milk, deep espresso, no distractions.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="cold popular" data-name="iced spanish latte sweet cold"><span class="item-index">03</span><div class="item-icon iced" aria-hidden="true"><i></i></div><div class="item-copy"><p>COLD / BEST SELLER</p><h2>Iced Spanish</h2><span>Cool, creamy, and made for the long road.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="bites popular" data-name="road croissant pastry buttery"><span class="item-index">04</span><div class="item-icon pastry" aria-hidden="true"><i></i></div><div class="item-copy"><p>BITES / MORNING</p><h2>Road Croissant</h2><span>Buttery, flaky, and best beside coffee.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="hot" data-name="americano black coffee hot"><span class="item-index">05</span><div class="item-icon espresso" aria-hidden="true"><i></i></div><div class="item-copy"><p>HOT / CLASSIC</p><h2>Americano</h2><span>Clean, long, and quietly powerful.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="hot" data-name="cappuccino foam coffee"><span class="item-index">06</span><div class="item-icon latte" aria-hidden="true"><i></i></div><div class="item-copy"><p>HOT / CLASSIC</p><h2>Cappuccino</h2><span>Espresso under a soft, generous cloud.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="cold" data-name="cold brew coffee smooth"><span class="item-index">07</span><div class="item-icon iced" aria-hidden="true"><i></i></div><div class="item-copy"><p>COLD / SLOW BREW</p><h2>Cold Brew</h2><span>Slow-made, smooth, and naturally bold.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="cold" data-name="iced matcha green latte"><span class="item-index">08</span><div class="item-icon iced green" aria-hidden="true"><i></i></div><div class="item-copy"><p>COLD / ALTERNATIVE</p><h2>Iced Matcha</h2><span>Bright, calm energy over ice.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="bites" data-name="chocolate cookie sweet"><span class="item-index">09</span><div class="item-icon pastry cookie" aria-hidden="true"><i></i></div><div class="item-copy"><p>BITES / SWEET</p><h2>Road Cookie</h2><span>Soft center, crisp edge, a little reward.</span></div><strong>—</strong></article>
+        <article class="menu-item reveal" data-category="bites" data-name="turkey cheese sandwich savory"><span class="item-index">10</span><div class="item-icon sandwich" aria-hidden="true"><i></i></div><div class="item-copy"><p>BITES / SAVORY</p><h2>Highway Toastie</h2><span>Warm, crisp, and ready to travel.</span></div><strong>—</strong></article>
+      </div>
+      <div class="empty-state" hidden><h2>No stop here.</h2><p>Try another search or browse the full menu.</p><button class="button button-primary" id="reset-menu">Show all</button></div>
+    </section>
+
+    <section class="menu-callout section-shell">
+      <div class="callout-card reveal">
+        <span>THE ROAD / 02</span><h2>YOUR REGULAR<br>IS WAITING.</h2><p>Official prices, seasonal drinks, and full product details will be added when the final café menu is provided.</p><a href="index.html#location" class="button button-light">Find The Road Cafe <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark"><i></i><i></i></span><span>THE ROAD <b>CAFE</b></span></a>
+    <p>COFFEE FOR PEOPLE IN MOTION.</p>
+    <div><a href="index.html">Home</a><a href="index.html#location">Location</a><span>© <span id="year"></span></span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
